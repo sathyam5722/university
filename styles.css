@@ -1,0 +1,548 @@
+/* Custom CSS - Enhanced styling for attractive UI */
+
+
+/* General Styles */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Poppins", sans-serif;
+}
+
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+
+/* Top Bar */
+
+.top-bar {
+    background: linear-gradient(90deg, #030945 0%, #0a1a7d 100%);
+    color: white;
+}
+
+.hover-link-light:hover {
+    color: rgba(255, 255, 255, 0.8) !important;
+    transition: all 0.3s ease;
+}
+
+
+/* Navbar Styling */
+
+.navbar {
+    box-shadow: 0 4px 6px -1px rgba(164, 156, 156, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.navbar-nav .nav-link {
+    position: relative;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #030945;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #030945;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 70%;
+}
+
+.dropdown-menu {
+    background-color: #030945 !important;
+}
+
+.dropdown-item {
+    color: #fff;
+}
+
+.dropdown-menu-animated {
+    animation: fadeIn 0.3s ease-in-out;
+    border-radius: 0.5rem;
+    border: none;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dropdown-item {
+    padding: 0.7rem 1.5rem;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+    transform: translateX(5px);
+}
+
+
+/* Announcement Bar */
+
+.announcement-bar {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+
+/* Carousel Styling */
+
+.carousel-item {
+    height: 510px;
+}
+
+.carousel-item img {
+    height: 100%;
+}
+
+.carousel-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-caption {
+    bottom: 20%;
+    padding: 2rem;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+    opacity: 0.7;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+    .carousel-item {
+        height: 400px;
+    }
+    .carousel-caption {
+        bottom: 10%;
+    }
+}
+
+
+/* About Section */
+
+.about-box {
+    background: linear-gradient(135deg, #030945 0%, #0a1a7d 100%);
+    padding: 3rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.img-hover-zoom {
+    transition: transform 0.5s ease;
+}
+
+.img-hover-zoom:hover {
+    transform: scale(1.03);
+}
+
+
+/* Programs Section */
+
+.programs-section {
+    background: linear-gradient(135deg, #030945 0%, #0a1a7d 100%);
+    position: relative;
+}
+
+.programs-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://via.placeholder.com/1600x900");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.1;
+}
+
+.pulse-btn {
+    position: relative;
+}
+
+.pulse-btn::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: inherit;
+    animation: pulse 2s infinite;
+    z-index: -1;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 0.3;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+}
+
+
+/* Courses Section */
+
+.course-card {
+    background: linear-gradient(135deg, #030945 0%, #0a1a7d 100%);
+    color: white;
+    border: none;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.icon-circle i {
+    font-size: 2.5rem;
+}
+
+.nav-pills .nav-link {
+    color: #030945;
+    border-radius: 30px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #030945;
+    color: white;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+
+/* Stats Section */
+
+.stats-section {
+    background: linear-gradient(135deg, #030945 0%, #0a1a7d 100%);
+    position: relative;
+}
+
+.stats-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://via.placeholder.com/1600x900");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.1;
+}
+
+.stat-circle {
+    width: 100px;
+    height: 100px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.stat-circle:hover {
+    transform: scale(1.1);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.stat-circle i {
+    font-size: 2.5rem;
+}
+
+
+/* Important Info Section */
+
+.important-info-section {
+    background: linear-gradient(135deg, #030945 0%, #0a1a7d 100%);
+}
+
+.info-item {
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.info-item:hover {
+    transform: translateX(10px);
+}
+
+.info-item a {
+    transition: all 0.3s ease;
+}
+
+.info-item:hover a {
+    color: #030945 !important;
+}
+
+
+/* NEP Section */
+
+.nep-section {
+    background: linear-gradient(135deg, #030945 0%, #0a1a7d 100%);
+    position: relative;
+}
+
+.nep-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://via.placeholder.com/1600x900");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.1;
+}
+
+
+/* Accolades */
+
+.accolade-box {
+    padding: 1rem;
+    /* background-color: white;
+  border-radius: 1rem; */
+    /* box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); */
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+}
+
+.accolade-box:hover {
+    transform: scale(1.2);
+    /* box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); */
+}
+
+
+/* Quick Links Sidebar */
+
+.quick-links {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1000;
+    width: 200px;
+    transition: all 0.3s ease;
+}
+
+.hover-link {
+    transition: all 0.3s ease;
+}
+
+.hover-link:hover {
+    color: #030945 !important;
+    background-color: rgba(248, 241, 241, 0.92);
+    padding-left: 1rem;
+}
+
+
+/* Back to Top Button */
+
+#backToTop {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+#backToTop:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Footer */
+
+.footer {
+    background: linear-gradient(135deg, #030945 0%, #0a1a7d 100%);
+    color: white;
+    position: relative;
+}
+
+.footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("https://via.placeholder.com/1600x900");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.05;
+}
+
+.footer-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 50px;
+    background-color: #fff;
+}
+
+.visitor-counter {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.counter-digit {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    width: 35px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0 2px;
+    border-radius: 4px;
+}
+
+.social-icon {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: white;
+    color: #030945;
+    transform: translateY(-5px);
+}
+
+
+/* Primary Color Override */
+
+.btn-primary,
+.bg-primary {
+    background-color: #030945 !important;
+    border-color: #030945 !important;
+}
+
+.text-primary {
+    color: #030945 !important;
+}
+
+.btn-primary:hover {
+    background-color: #020630 !important;
+    border-color: #020630 !important;
+}
+
+.
+/* Responsive Adjustments */
+
+@media (max-width: 768px) {
+    .about-box {
+        padding: 2rem;
+    }
+    .stat-circle {
+        width: 80px;
+        height: 80px;
+    }
+    .stat-circle i {
+        font-size: 2rem;
+    }
+}
+
+.custom-dropdown {
+    background-color: #030945 !important;
+    /* Dark Blue Background */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.custom-dropdown .dropdown-item {
+    color: white !important;
+    /* White Text */
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    /* Light Hover Effect */
+}

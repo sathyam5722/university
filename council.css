@@ -1,0 +1,21 @@
+
+.content {
+    margin-left: 270px;
+    padding: 20px;
+}
+
+.highlight {
+    background: #ddd;
+}
+
+.card-title{
+    background-color: #030945;
+    width:420px;
+}
+
+.card-text{
+    /* font-family: "Wales Serif", Georgia, Times New Roman, serif; */
+    font-family:Arial, Helvetica, sans-serif;
+    /* font-family: Helvetica; */
+    font-size: 18px;
+}

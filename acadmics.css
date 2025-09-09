@@ -1,0 +1,52 @@
+.sidebar {
+    height: 100%;
+    background: #f8f9fa;
+    padding: 20px;
+    position: absolute;
+    /* Keep it absolute to position it on the right */
+    right: 0;
+    /* Position it to the right */
+    width: 250px;
+    /* Set the width of the sidebar */
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #000;
+    border-right: 3px solid transparent;
+}
+
+.sidebar a:hover,
+.sidebar .active {
+    border-left: 3px solid #030945;
+    font-weight: bold;
+}
+
+.content {
+    margin-right: 270px;
+    /* Leave space for the sidebar */
+    padding: 40px;
+}
+
+.founder-img {
+    max-width: 100%;
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        position: relative;
+        /* Change to relative on smaller screens */
+        width: 100%;
+        /* Full width on smaller screens */
+        height: auto;
+        /* Auto height */
+    }
+    .content {
+        margin-right: 0;
+        /* Remove margin on smaller screens */
+    }
+}

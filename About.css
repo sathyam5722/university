@@ -1,0 +1,43 @@
+.sidebar {
+    height: 100%;
+    background: #f8f9fa;
+    padding: 20px;
+    position: absolute;
+    width: 250px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #000;
+    border-left: 3px solid transparent;
+}
+
+.sidebar a:hover,
+.sidebar .active {
+    border-left: 3px solid #030945;
+    font-weight: bold;
+}
+
+.content {
+    margin-left: 270px;
+    padding: 40px;
+}
+
+.founder-img {
+    max-width: 100%;
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+    .content {
+        margin-left: 0;
+    }
+}

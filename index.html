@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMC Engineering College</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar py-2 d-none d-md-block">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <small class=" text-uppercase">Welcome to AMC Engineering College</small>
+                </div>
+                <div class="col-md-6 text-end">
+                    <small class="me-3"><a href="#" class="text-white text-decoration-none hover-link-light">Staff Login</a></small>
+                    <small class="me-3">|</small>
+                    <small class="me-3"><a href="#" class="text-white text-decoration-none hover-link-light">Student Login</a></small>
+                    <small class="me-3">|</small>
+                    <small><a href="#" class="text-white text-decoration-none hover-link-light">Careers @ AMC</a></small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <a href="file:///C:/Users/Admin/Desktop/website/html/index.html"><img src="../images/logo/AMC1.png" alt="AMC Engineering College" height="60"></a>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-uppercase" href="#" role="button" data-bs-toggle="dropdown">
+              About
+            </a>
+                        <ul class="dropdown-menu dropdown-menu-animated">
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/website/html/About.html">About AMC</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/website/html/vision.html">Vision and Mission</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/website/html/council.html#">Council of Trustees</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/website/html/board%20of%20gov.html">Board of Governors</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/website/html/AMC%20Officials.html">AMC Officials</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/website/html/principal.html">Principal</a></li>
+                        </ul>
+                    </li>
+                    <br>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-uppercase" href="#" role="button" data-bs-toggle="dropdown">
+              Admissions
+            </a>
+                        <ul class="dropdown-menu dropdown-menu-animated">
+                            <li><a class="dropdown-item" href="#">Admission Process</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/website/html/Applyform.html">Apply Now</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-uppercase" href="#" role="button" data-bs-toggle="dropdown">
+              Academics
+            </a>
+                        <ul class="dropdown-menu dropdown-menu-animated">
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/website/html/undergraduation.html">Undergraduation</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/website/html/Postgraduation.html">Postgraduation</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/website/html/PHD.html">Ph.D</a></li>
+                            <li><a class="dropdown-item" href="#">Science & Humanity</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-uppercase" href="#" role="button" data-bs-toggle="dropdown">
+              Departments
+            </a>
+                        <ul class="dropdown-menu dropdown-menu-animated">
+                            <li><a class="dropdown-item" href="#">Artificial Intelligence and Machine Learning</a></li>
+                            <li><a class="dropdown-item" href="#">Computer Science and Engineering</a></li>
+                            <li><a class="dropdown-item" href="#">Information Science and Engineering</a></li>
+                            <li><a class="dropdown-item" href="#">Electronics and Communication Engineering</a></li>
+                            <li><a class="dropdown-item" href="#">Mechanical Engineering</a></li>
+                            <li><a class="dropdown-item" href="#">Civil Engineering</a></li>
+                            <li><a class="dropdown-item" href="#">Master of Business Administration (MBA)</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-uppercase" href="#" role="button" data-bs-toggle="dropdown">
+              Research & Consultancy
+            </a>
+                        <ul class="dropdown-menu dropdown-menu-animated">
+                            <li><a class="dropdown-item" href="#">Research Overview</a></li>
+                            <li><a class="dropdown-item" href="#">Memorandum of Understanding (MoU)</a></li>
+                            <li><a class="dropdown-item" href="#">Advanced Materials Research Facilities</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-uppercase" href="#" role="button" data-bs-toggle="dropdown">
+              Facilities
+            </a>
+                        <ul class="dropdown-menu dropdown-menu-animated">
+                            <li><a class="dropdown-item" href="#">Network INfrastructure</a></li>
+                            <li><a class="dropdown-item" href="#">E-Studio</a></li>
+                            <li><a class="dropdown-item" href="#">INstitution Innovation Council</a></li>
+                            <li><a class="dropdown-item" href="#">Entrepreneurship Development Cell</a></li>
+                            <li><a class="dropdown-item" href="#">Higher education center</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-uppercase" href="#" role="button" data-bs-toggle="dropdown">
+              Campus Life
+            </a>
+                        <ul class="dropdown-menu dropdown-menu-animated">
+                            <li><a class="dropdown-item" href="#">Mentorship</a></li>
+                            <li><a class="dropdown-item" href="#">Sports Facilities</a></li>
+                            <li><a class="dropdown-item" href="#">Hostel/Residence</a></li>
+                            <li><a class="dropdown-item" href="#">Clubs&Associations</a></li>
+                            <li><a class="dropdown-item" href="#">Green Campus</a></li>
+                            <li><a class="dropdown-item" href="#">Professional Counselling</a></li>
+                            <li><a class="dropdown-item" href="#">Newsletters</a></li>
+                            <li><a class="dropdown-item" href="#">TechTransform</a></li>
+                            <li><a class="dropdown-item" href="#">Graduation Day</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-uppercase" href="#" role="button" data-bs-toggle="dropdown">
+              Placement
+            </a>
+                        <ul class="dropdown-menu dropdown-menu-animated">
+                            <li><a class="dropdown-item" href="#">The Placement Cell</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold text-uppercase" href="#" role="button" data-bs-toggle="dropdown">
+              Accreditations
+            </a>
+                        <ul class="dropdown-menu dropdown-menu-animated">
+                            <li><a class="dropdown-item" href="#">NBA</a></li>
+                            <li><a class="dropdown-item" href="#">NAAC</a></li>
+                            <li><a class="dropdown-item" href="#">AQAR</a></li>
+                            <li><a class="dropdown-item" href="#">Autonomous Approvals</a></li>
+                            <li><a class="dropdown-item" href="#">NIRF</a></li>
+                            <li><a class="dropdown-item" href="#">CII</a></li>
+                            <li><a class="dropdown-item" href="#">ARIIA</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar py-2 bg-light">
+        <div class="container">
+            <marquee class="text-primary fw-medium" scrollamount="5" onmouseover="this.stop();" onmouseout="this.start();" id="announcementMarquee">
+                <a href="#" class="me-4 text-primary text-decoration-none"><u>IEEE International Conference on Computing for Sustainability and Intelligent Future (Comp-SIF)</u></a>
+                <span class="me-4">|</span>
+                <a href="#" class="me-4 text-primary text-decoration-none"><u>Cyber Security Expert Talk</u></a>
+                <span class="me-4">|</span>
+                <a href="../images/pdfs/Hostel Fees 2023-2024 - Revised June 2023.pdf" class="me-4 text-primary text-decoration-none"><u>Hostel Fees</u></a>
+                <span class="me-4">|</span>
+                <a href="#" class="me-4 text-primary text-decoration-none"><u>Circulars</u></a>
+                <span class="me-4">|</span>
+                <a href="#" class="me-4 text-primary text-decoration-none"><u>Syllabus</u></a>
+                <span class="me-4">|</span>
+                <a href="#" class="me-4 text-primary text-decoration-none"><u>Bus Routes</u></a>
+            </marquee>
+        </div>
+    </div>
+
+    <!-- <div class="announcement-bar py-2">
+    <div class="container">
+      <marquee class="text-danger fw-medium" scrollamount="5">
+        <span class="me-4">IEEE International Conference on Computing for Sustainability and Intelligent Future (Comp-SIF)</span>
+        <span class="me-4">|</span>
+        <span class="me-4">Cyber Security Expert Talk</span>
+        <span class="me-4">|</span>
+        <span class="me-4">Hostel Fees</span>
+        <span class="me-4">|</span>
+        <span class="me-4">Circulars</span>
+        <span class="me-4">|</span>
+        <span class="me-4">Syllabus</span>
+        <span class="me-4">|</span>
+        <span class="me-4">Bus Routes</span>
+      </marquee>
+    </div>
+  </div> -->
+
+    <!-- Hero Slider -->
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" class="active"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="../images/slider/slide_placement_1.png" class="d-block w-100" alt="Campus view">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption">
+                    <h1 class="display-4 fw-bold text-shadow" data-aos="fade-up">AMC Engineering College</h1>
+                    <p class="lead text-shadow" data-aos="fade-up" data-aos-delay="200">Empowering students with knowledge, innovation, and skills for a successful future</p>
+                    <a href="#" class="btn btn-primary btn-lg mt-3" data-aos="fade-up" data-aos-delay="400">Explore Programs</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="../images/slider/sliderbrand1.jpg" class="d-block w-100" alt="Students in classroom">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption">
+                    <h1 class="display-4 fw-bold text-shadow" data-aos="fade-up">Excellence in Education</h1>
+                    <p class="lead text-shadow" data-aos="fade-up" data-aos-delay="200">Providing quality education with state-of-the-art facilities</p>
+                    <a href="#" class="btn btn-primary btn-lg mt-3" data-aos="fade-up" data-aos-delay="400">Learn More</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="../images/slider/bmstree_with_text.jpg" class="d-block w-100" alt="Library">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption">
+                    <h1 class="display-4 fw-bold text-shadow" data-aos="fade-up">Shape Your Future</h1>
+                    <p class="lead text-shadow" data-aos="fade-up" data-aos-delay="200">Join our community of innovators and leaders</p>
+                    <a href="#" class="btn btn-primary btn-lg mt-3" data-aos="fade-up" data-aos-delay="400">Apply Now</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+
+    <!-- About Section -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-right">
+                    <div class="about-box h-100 d-flex align-items-center justify-content-center">
+                        <h2 class="display-6 fw-bold text-white">ABOUT US</h2>
+                    </div>
+                </div>
+                <div class="col-md-8 d-flex align-items-center" data-aos="fade-left">
+                    <p class="text-secondary">
+                        AMC Institutions, a premier educational group in Karnataka, was established under the Paramahamsa Foundation Trust with a mission to provide world-class education in multiple disciplines. With over three decades of excellence, AMC has nurtured thousands
+                        of students, equipping them with knowledge, innovation, and professional skills to excel in their careers. Located on a lush 52-acre campus in the heart of Bangalore's tech corridor (Bannerghatta), AMC offers a vibrant learning
+                        environment with state-of-the-art facilities.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row mt-5 g-4">
+                <div class="col-md-6" data-aos="fade-right">
+                    <div class="img-hover-zoom rounded shadow-lg overflow-hidden">
+                        <video id="myVideo" class="img-fluid w-100" controls>
+              <source src="../images/logo/AMC_Engineering_College(720p).mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+                    </div>
+                </div>
+                <div class="col-md-6 d-flex flex-column justify-content-center" data-aos="fade-left">
+                    <h2 class="display-6 fw-bold text-dark mb-3">Vision and Mission</h2>
+                    <p class="text-secondary mb-4">
+                        <b>Vision</b>
+                        <br> To be a Leader in Imparting Value Based Technical Education and Research for the benefit of Society
+                        <br>
+                        <b>Mission</b>
+                        <br> Provide state-of-the-art infrastructure and facilities. Implement modern pedagogical methods in delivering academic programs with an experienced and committed faculty. Create a vibrant ambience that promotes learning, research,
+                        invention and innovation. Enhance Institute-Industry interface through collaborative research and consultancy. Generate and disseminate knowledge through startups, training programmes, workshops, seminars, conferences, and publications.
+                    </p>
+                    <a href="file:///C:/Users/Admin/Desktop/website/html/vision.html" class="btn btn-primary fw-semibold align-self-start">KNOW MORE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="py-5 programs-section text-white">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-6 fw-bold mb-4">M.TECH IN CYBER SECURITY</h2>
+                <p class="mx-auto" style="max-width: 800px;">
+                    AMC Institute of Technology and Management offers a 2 year Master of Technology in Cyber Security. Affiliated to Visvesvaraya Technological University, also offers students to explore the possibilities of Entrepreneurship through its incubation programme
+                    and much more.
+                </p>
+                <a href="#" class="btn btn-light fw-semibold mt-3 pulse-btn">ENQUIRE NOW</a>
+            </div>
+
+            <div class="mt-5" data-aos="fade-up" data-aos-delay="200">
+                <h2 class="display-6 fw-bold mb-4 text-center">Master of Business Administration - MBA</h2>
+                <p class="mx-auto text-center" style="max-width: 800px;">
+                    AMC Institute of Technology and Management offers a 2 year Master of Business Administration programme with an option to opt for International Immersion. Affiliated to Visvesvaraya Technological University, also offers students to explore the possibilities
+                    of Entrepreneurship through its incubation programme and much more.
+                </p>
+                <div class="text-center mt-3">
+                    <a href="file:///C:/Users/Admin/Desktop/website/html/PGmba.html" class="btn btn-light fw-semibold pulse-btn">ENQUIRE NOW</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-md-6 mb-4 mb-md-0" data-aos="fade-right">
+                    <h2 class="display-6 fw-bold mb-3 text-dark">Impact your world through study</h2>
+                    <p class="text-secondary">
+                        Encourage Students and Faculty to catalyze development of innovation-driven enterprises
+                    </p>
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <div class="img-hover-zoom rounded shadow-lg overflow-hidden">
+                        <img src="../images/slider/facility.jpg" alt="Campus facility" class="img-fluid w-100">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <h2 class="display-6 fw-bold mb-5 text-center text-dark" data-aos="fade-up">Academics</h2>
+
+            <!-- Tabs -->
+            <ul class="nav nav-pills justify-content-center mb-5" id="coursesTab" role="tablist" data-aos="fade-up">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="undergraduate-tab" data-bs-toggle="tab" data-bs-target="#undergraduate" type="button" role="tab">Under Graduate</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="postgraduate-tab" data-bs-toggle="tab" data-bs-target="#postgraduate" type="button" role="tab">Post Graduate</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="phd-tab" data-bs-toggle="tab" data-bs-target="#phd" type="button" role="tab">Ph.D</button>
+                </li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content" id="coursesTabContent">
+                <!-- Undergraduate Courses -->
+                <div class="tab-pane fade show active" id="undergraduate" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/CS Engineering.jpg" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Artificial Intelligence and Machine Learning</h3>
+                                    <p class="card-text">To develop professionals equipped to build sustainable and intelligent systems.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/UGAI&ML.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/Data Science.jpg" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Computer Science & Engineering with Data Science</h3>
+                                    <p class="card-text">Multidisciplinary course that combines elements of Computer Science & Engineering with Data Science.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/UGcs&Datascience.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="\mb-3">
+                                        <img src="../images/mba/computer-science-engineering-1024x683.jpg" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Computer Science and Engineering</h3>
+                                    <p class="card-text">Computer Science & Engineering deals with the theoretical foundations of information.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/UGcs&engineering.html#" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/Information Science.jpg" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Information Science and Engineering</h3>
+                                    <p class="card-text">Electronics and Communication is an engineering discipline that brings together various fields of engineering.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/UG%20information%20science.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/Electronics and Communication.jpg" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Electronics and Communication Engineering</h3>
+                                    <p class="card-text">Electronics and Communication is an engineering discipline that brings together various fields of engineering.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/UG%20Electronics%20and%20communication.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/Electrical & Electronics Engineering.jpg" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Electrical and Electronics Engineering</h3>
+                                    <p class="card-text">Electrical and Electronics engineering deals with the study and application of electricity, electronics.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/UG%20EEE.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postgraduate Courses -->
+                <div class="tab-pane fade" id="postgraduate" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/Master of Computer Application.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Master of Computer Applications (MCA)</h3>
+                                    <p class="card-text">Advanced program focusing on computer applications and software development.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PGmca.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/M.Tech Computer Science & Engineering.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">M.Tech in Computer Science and Engineering</h3>
+                                    <p class="card-text">Advanced studies in computer science with specialization options.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PGcs&engineering.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/M.Tech Machine Design.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">M.Tech Machine Design</h3>
+                                    <p class="card-text">Specialized program focusing on cyber security and information protection.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PGmachin%20designe.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/M.Tech VLSI.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">M.Tech  in Very Large Scale Integration</h3>
+                                    <p class="card-text">Specialized program focusing on cyber security and information protection.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PGvlsi.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/M.Tech Digital Electronics & Communication.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">M.Tech Digital Electronics & Communication</h3>
+                                    <p class="card-text">Specialized program focusing on cyber security and information protection.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PGdigital%20electronics.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mx-auto" data-aos="fade-up" data-aos-delay="100">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/Master of Business Administration.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Master of Business Administration</h3>
+                                    <p class="card-text">Comprehensive business management program with specialization options.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PGmba.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PhD Courses -->
+                <div class="tab-pane fade" id="phd" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/p.gd Computer Science & Engineering.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Computer Science & Engineering</h3>
+                                    <p class="card-text">Advanced program focusing on computer applications and software development.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PHDcs&engineering.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/p.hd Information Science& Engineering.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Information Science& Engineering</h3>
+                                    <p class="card-text">Advanced studies in computer science with specialization options.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PHDinformationscience.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/p.hd Mechanical Engineering.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Mechanical Engineering</h3>
+                                    <p class="card-text">Specialized program focusing on cyber security and information protection.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PHDmechanical.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/p.hd Physics.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Physics</h3>
+                                    <p class="card-text">Specialized program focusing on cyber security and information protection.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PHDphysics.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/p.hd Chemistry.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Chemistry</h3>
+                                    <p class="card-text">Specialized program focusing on cyber security and information protection.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PHDchemistry.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mx-auto" data-aos="fade-up" data-aos-delay="100">
+                            <div class="card h-100 course-card">
+                                <div class="card-body text-center p-4">
+                                    <div class="mb-3">
+                                        <img src="../images/mba/p.hd Mathematics.jfif" alt="Course Icon" class="img-fluid" style="width: 80px; height: 80px;">
+                                    </div>
+                                    <h3 class="card-title h5 fw-bold">Mathematics</h3>
+                                    <p class="card-text">Comprehensive business management program with specialization options.</p>
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/PHDMathematics.html" class="btn btn-outline-light mt-3">KNOW MORE</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter -->
+    <section class="py-5 stats-section text-white">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-6 col-md-3 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-circle mx-auto mb-3">
+                        <i class="bi bi-people"></i>
+                    </div>
+                    <div class="counter fs-2 fw-bold">5000</div>
+                    <div class="fs-5">Students</div>
+                </div>
+                <div class="col-6 col-md-3 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-circle mx-auto mb-3">
+                        <i class="bi bi-book"></i>
+                    </div>
+                    <div class="counter fs-2 fw-bold">50</div>
+                    <div class="fs-5">Courses</div>
+                </div>
+                <div class="col-6 col-md-3 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-circle mx-auto mb-3">
+                        <i class="bi bi-award"></i>
+                    </div>
+                    <div class="counter fs-2 fw-bold">120</div>
+                    <div class="fs-5">Awards</div>
+                </div>
+                <div class="col-6 col-md-3 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-circle mx-auto mb-3">
+                        <i class="bi bi-building"></i>
+                    </div>
+                    <div class="counter fs-2 fw-bold">30</div>
+                    <div class="fs-5">Years of Excellence</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Important Information -->
+    <section class="py-5 important-info-section text-white">
+        <div class="container">
+            <h2 class="display-6 fw-bold mb-5 text-center" data-aos="fade-up">IMPORTANT INFORMATION</h2>
+            <div class="row g-4">
+                <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-white rounded p-4 h-100 shadow-lg">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item bg-light rounded shadow-sm mb-3 info-item">
+                                <a href="#" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <i class="bi bi-arrow-right me-2"></i> Conferment of Autonomous
+                                </a>
+                            </li>
+                            <li class="list-group-item mb-3 info-item">
+                                <a href="#" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <i class="bi bi-arrow-right me-2"></i> UG and PG program have been Accreditated by NBA
+                                </a>
+                            </li>
+                            <li class="list-group-item bg-light rounded shadow-sm mb-3 info-item">
+                                <a href="#" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <i class="bi bi-arrow-right me-2"></i> Accreditated by NAAC with 'A+' Grade
+                                </a>
+                            </li>
+                            <li class="list-group-item mb-3 info-item">
+                                <a href="#" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <i class="bi bi-arrow-right me-2"></i> College Development Details
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-white rounded p-4 h-100 shadow-lg">
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item bg-light rounded shadow-sm mb-3 info-item">
+                                <a href="#" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <i class="bi bi-arrow-right me-2"></i> Hostel Admission Application
+                                </a>
+                            </li>
+                            <li class="list-group-item mb-3 info-item">
+                                <a href="#" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <i class="bi bi-arrow-right me-2"></i> Bus Routes Information
+                                </a>
+                            </li>
+                            <li class="list-group-item bg-light rounded shadow-sm mb-3 info-item">
+                                <a href="#" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <i class="bi bi-arrow-right me-2"></i> Scholarships Available to Students
+                                </a>
+                            </li>
+                            <li class="list-group-item mb-3 info-item">
+                                <a href="#" class="text-decoration-none text-dark d-flex align-items-center">
+                                    <i class="bi bi-arrow-right me-2"></i> College Internal Compliant Committee (CICC)
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEP Section -->
+    <section class="py-5 nep-section text-white">
+        <div class="container">
+            <h2 class="display-6 fw-bold mb-4 text-center" data-aos="fade-up">National Education Policy (NEP) 2020</h2>
+            <p class="text-center mx-auto" style="max-width: 800px;" data-aos="fade-up" data-aos-delay="200">
+                The NEP 2020 is the first education policy of the 21st century and replaces the thirty-four year old National Policy on Education (NPE), 1986. Built on the foundational pillars of Access, Equity, Quality, Affordability and Accountability, this policy
+                is aligned to the 2030 Agenda for Sustainable Development and aims to transform India into a vibrant knowledge society and global knowledge superpower by making college education more holistic, flexible, multidisciplinary, suited to 21st
+                century needs and aimed at bringing out the unique capabilities of each student.
+            </p>
+        </div>
+    </section>
+
+    <!-- Accolades -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <h2 class="display-6 fw-bold mb-5 text-center text-dark" data-aos="fade-up">Accolades</h2>
+            <div class="row justify-content-center align-items-center g-4">
+                <div class="col-6 col-md-2 text-center" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="accolade-box">
+                        <img src="../images/accreditions/aicte.png" alt="NBA" class="img-fluid w-50 w-md-75">
+                    </div>
+                </div>
+                <div class="col-6 col-md-2 text-center" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="accolade-box">
+                        <img src="../images/accreditions/mhrd.jpg" alt="NAAC" class="img-fluid w-50 w-md-75">
+                    </div>
+                </div>
+                <div class="col-6 col-md-2 text-center" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="accolade-box">
+                        <img src="../images/accreditions/naac.png" alt="NIRF" class="img-fluid w-50 w-md-75">
+                    </div>
+                </div>
+                <div class="col-6 col-md-2 text-center" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="accolade-box">
+                        <img src="../images/accreditions/nba.png" alt="ARIIA" class="img-fluid w-50 w-md-75">
+                    </div>
+                </div>
+                <div class="col-6 col-md-2 text-center" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="accolade-box">
+                        <img src="../images/accreditions/nirf.jpg" alt="AICTE" class="img-fluid w-50 w-md-75">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Quick Links Sidebar -->
+
+    <!-- Quick Links Dropdown Button -->
+    <div class="dropdown position-fixed top-50 end-0 translate-middle-y" style="z-index: 1100;">
+        <button class="btn btn-primary dropdown-toggle d-flex flex-column align-items-center" type="button" id="quickLinksDropdown" data-bs-toggle="dropdown" aria-expanded="false" style="border-radius: 10px 0 0 10px; position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 1100;">
+      QUICK <br> LINKS
+  </button>
+
+        <!-- Dropdown Menu -->
+        <ul class="dropdown-menu dropdown-menu-end custom-dropdown" aria-labelledby="quickLinksDropdown">
+            <li><a class="dropdown-item text-white" href="#">📜 Scholarships</a></li>
+            <li><a class="dropdown-item text-white" href="#">✅ Best Practices</a></li>
+            <li><a class="dropdown-item text-white" href="#">🖼 Media</a></li>
+            <li><a class="dropdown-item text-white" href="#">📷 Gallery</a></li>
+            <li><a class="dropdown-item text-white" href="#">📄 Circulars</a></li>
+        </ul>
+    </div>
+   
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary rounded-circle position-fixed bottom-0 end-0 m-4 d-none">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+    <!-- Footer -->
+    <footer class="footer pt-5 pb-3">
+        <div class="container">
+            <div class="row mb-4 g-4">
+                <!-- Contact Information -->
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <h5 class="fw-bold mb-4 position-relative pb-2 footer-title">REACH US</h5>
+                    <div class="mb-4">
+                        <p class="d-flex">
+                            <i class="bi bi-geo-alt me-2 text-primary"></i>
+                            <span>
+                AMC Institute of Engineering & Management,<br>
+                Bunnargata Main Road,<br>
+                Bengaluru - 560083.
+              </span>
+                        </p>
+                        <div>
+                            <h6 class="fw-bold mb-2">CONTACT US</h6>
+                            <p class="d-flex align-items-center mb-2">
+                                <i class="bi bi-telephone me-2 text-primary"></i>
+                                <span>Admissions: <a href="tel:08000000000" class="text-white hover-link">080-00000000</a></span>
+                            </p>
+                            <p class="d-flex align-items-center mb-2">
+                                <i class="bi bi-telephone me-2 text-primary"></i>
+                                <span>AMC Office: <a href="tel:08000000000" class="text-white hover-link">080-00000000</a></span>
+                            </p>
+                            <p class="d-flex align-items-center">
+                                <i class="bi bi-envelope me-2 text-primary"></i>
+                                <span>Email: <a href="mailto:principal@amc.in" class="text-white hover-link">principal@amc.in</a></span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <h5 class="fw-bold mb-4 position-relative pb-2 footer-title">QUICK LINKS</h5>
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/index.html" class="text-white text-decoration-none hover-link">
+                                        <span class="me-1">›</span> Home
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/About.html" class="text-white text-decoration-none hover-link">
+                                        <span class="me-1">›</span> About
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#" class="text-white text-decoration-none hover-link">
+                                        <span class="me-1">›</span> Admissions
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="file:///C:/Users/Admin/Desktop/website/html/undergraduation.html" class="text-white text-decoration-none hover-link">
+                                        <span class="me-1">›</span> Programmes
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <a href="#" class="text-white text-decoration-none hover-link">
+                                        <span class="me-1">›</span> Placement
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#" class="text-white text-decoration-none hover-link">
+                                        <span class="me-1">›</span> Library
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#" class="text-white text-decoration-none hover-link">
+                                        <span class="me-1">›</span> Sports
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#" class="text-white text-decoration-none hover-link">
+                                        <span class="me-1">›</span> Contact
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visitor Counter -->
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <h5 class="fw-bold mb-4 position-relative pb-2 footer-title">VISITOR COUNTER</h5>
+                    <div class="visitor-counter p-4 rounded text-center bg-primary text-white">
+                        <div class="d-flex justify-content-center mb-3">
+                            <div class="d-flex">
+                                <div class="counter-digit" id="counter-digit-1">0</div>
+                                <div class="counter-digit" id="counter-digit-2">0</div>
+                                <div class="counter-digit" id="counter-digit-3">0</div>
+                                <div class="counter-digit" id="counter-digit-4">0</div>
+                                <div class="counter-digit" id="counter-digit-5">0</div>
+                                <div class="counter-digit" id="counter-digit-6">0</div>
+                            </div>
+                        </div>
+                        <p class="text-white">Visitors Count</p>
+                    </div>
+                </div>
+                <!-- Social Media Links -->
+                <div class="d-flex justify-content-center gap-3 mb-4" data-aos="fade-up">
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-twitter"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </div>
+
+                <!-- Copyright -->
+                <div class="text-center pt-3 border-top border-secondary">
+                    <p class="text-white">© 2025 <a href="#" class="text-white text-decoration-none">@SATHYAM KUMAR / SAGAR BIST</a>. All Rights Reserved.</p>
+                </div>
+            </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

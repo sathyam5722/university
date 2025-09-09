@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Local Storage Example</title>
+</head>
+<body>
+<div>
+  <h2>Enter Your Name</h2>
+
+  <input type="text" id="nameInput" placeholder="Enter your name">
+  <button onclick="saveName()">Save Name</button>
+  <button onclick="getName()">Get Name</button>
+
+  <p id="displayName"></p>
+</div>
+<div>
+    <h2>Enter Your Name</h2>
+  
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button onclick="saveName()">Save Name</button>
+    <button onclick="getName()">Get Name</button>
+  
+    <p id="displayName"></p>
+  </div>
+  <div>
+    <h2>Enter Your Name</h2>
+  
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button onclick="saveName()">Save Name</button>
+    <button onclick="getName()">Get Name</button>
+  
+    <p id="displayName"></p>
+  </div>
+  <table class="table">
+    <thead>
+      <tr>
+        <th scope="col">#</th>
+        <th scope="col">First</th>
+        <th scope="col">Last</th>
+        <th scope="col">Handle</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">1</th>
+        <td>Mark</td>
+        <td>Otto</td>
+        <td>@mdo</td>
+      </tr>
+      <tr>
+        <th scope="row">2</th>
+        <td>Jacob</td>
+        <td>Thornton</td>
+        <td>@fat</td>
+      </tr>
+      <tr>
+        <th scope="row">3</th>
+        <td>John</td>
+        <td>Doe</td>
+        <td>@social</td>
+      </tr>
+    </tbody>
+  </table>
+  <script>
+    // Function to save the name to local storage
+    function saveName() {
+      const name = document.getElementById("nameInput").value;
+      localStorage.setItem("username", name);
+      alert("Name saved to local storage!");
+    }
+
+    // Function to retrieve the name from local storage
+    function getName() {
+      const storedName = localStorage.getItem("username");
+      if (storedName) {
+        document.getElementById("displayName").textContent = "Welcome, " + storedName + "!";
+      } else {
+        document.getElementById("displayName").textContent = "No name found in local storage.";
+      }
+    }
+  </script>
+
+</body>
+</html>
